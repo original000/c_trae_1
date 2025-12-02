@@ -1,130 +1,41 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
+# Ignore compiled executables
+*.exe
+*.out
 *.o
 *.obj
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# debug information files
-*.dwo
-
-# Build directories
+# Ignore build directories
 build/
-Build/
-cmake-build-*/
-out/
-bin/
-obj/
+output/
 
-# CMake generated files
-CMakeCache.txt
-CMakeFiles/
-CMakeScripts/
-Testing/
-Makefile
-cmake_install.cmake
-install_manifest.txt
-compile_commands.json
-CTestTestfile.cmake
-
-# VSCode configuration
+# Ignore IDE and editor files
 .vscode/
-.vs/
-
-# Windows system files
-Thumbs.db
-Thumbs.db:encryptable
-ehthumbs.db
-ehthumbs_vista.db
-*.stackdump
-[Dd]esktop.ini
-$RECYCLE.BIN/
-*.cab
-*.msi
-*.msix
-*.msm
-*.msp
-*.lnk
-
-# Visual Studio files
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-*.vcxproj.user
-*.vcxproj.filters
-*.tlog/
-*.log
-*.sdf
-*.opensdf
-*.vspscc
-*.vssscc
-.ipch/
-aps/
-*.ncb
-*.opendb
-
-# Qt related (如果使用Qt)
-moc_*.cpp
-ui_*.h
-qrc_*.cpp
-*.qm
-*.rcc
-
-# Doxygen
-doc/html/
-doc/latex/
-doc/man/
-doc/xml/
-Doxyfile.bak
-
-# Clangd
-.clangd/
-compile_commands.json
-
-# Ninja build files
-build.ninja
-rules.ninja
-.ninja_deps
-.ninja_log
-
-# Misc
+.idea/
 *.swp
 *.swo
 *~
 .DS_Store
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore log files
+*.log
+
+# Ignore backup files
+*.bak
+*.backup
+
+# Ignore package manager files
+node_modules/
+package-lock.json
+Pipfile.lock
+
+# Ignore OS specific files
+Thumbs.db
+
+# Ignore documentation files
+*.pdf
+*.docx
+*.xlsx
